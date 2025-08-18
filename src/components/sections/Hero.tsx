@@ -147,16 +147,15 @@ const Hero = () => {
             </div>
             <h1 className={getAnimationClass('0.3s')} style={{ transitionDelay: '0.3s' }}>
               <span className="text-xl md:text-5xl lg:text-5xl font-bold leading-tight block mt-4">
-                Achieve Measurable Growth through AI-Driven Insights and Data-Backed Strategies by <span style={{ color: '#0033A0' }}>Big Data Rhino</span>
+                Achieve Measurable Growth through AI-Driven Insights and Data-Backed Strategies by <span style={{ color: '#7C3AED' }}>Adira Enterprises</span>
               </span>
             </h1>
             <div className={`flex items-center gap-4 pt-6 ${getAnimationClass('0.6s')}`} style={{ transitionDelay: '0.6s' }}>
-              {/* News Button */}
               <Link 
-                to="/about/news" 
-                className="inline-flex items-center px-6 py-3 bg-rhino-blue text-white font-medium rounded-lg shadow-md hover:bg-blue-700 transition-colors duration-300"
+                to="/about/vision" 
+                className="inline-flex items-center px-6 py-3 bg-rhino-blue text-white font-medium rounded-lg shadow-md hover:bg-violet-700 transition-colors duration-300"
               >
-                <span className="mr-2">Latest News</span>
+                <span className="mr-2">Our Vision</span>
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
                   <path fillRule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
@@ -212,7 +211,7 @@ const Hero = () => {
           <div className="max-w-5xl mx-auto">
             <h2 className={`text-xl font-bold text-rhino-dark dark:text-gray-100 mb-4 ${companyOverviewVisible ? getAnimationClass('0.2s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.2s' }}>Discover Our Foundation</h2>
             <p className={`text-lg text-gray-600 dark:text-gray-300 mb-4 ${companyOverviewVisible ? getAnimationClass('0.3s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.3s' }}>
-              At the heart of Big Data Rhino is a commitment to transforming complex data challenges into clear, actionable solutions. Founded on the principles of innovation and expertise, we strive to be more than just a service provider – we aim to be your trusted partner in navigating the world of big data and artificial intelligence.
+              At the heart of Adira Enterprises is a commitment to transforming complex data challenges into clear, actionable solutions. Founded on the principles of innovation and expertise, we strive to be more than just a service provider – we aim to be your trusted partner in navigating the world of big data and artificial intelligence.
             </p>
             <p className={`text-lg text-gray-600 dark:text-gray-300 ${companyOverviewVisible ? getAnimationClass('0.4s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.4s' }}>
               Our journey began with a simple yet powerful idea: to empower businesses of all sizes to harness the power of their data to drive growth, efficiency, and innovation.
@@ -248,7 +247,7 @@ const Hero = () => {
           <div className="max-w-5xl mx-auto">
             <h2 className={`text-3xl font-bold text-rhino-dark dark:text-gray-100 mb-4 ${technologyInnovationVisible ? getAnimationClass('0.2s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.2s' }}>The Power of Innovation</h2>
             <p className={`text-lg text-gray-600 dark:text-gray-300 mb-4 ${technologyInnovationVisible ? getAnimationClass('0.3s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.3s' }}>
-              In the rapidly evolving landscape of data science and artificial intelligence, staying ahead requires a relentless commitment to innovation. At Big Data Rhino, we foster a culture of continuous learning and experimentation.
+              In the rapidly evolving landscape of data science and artificial intelligence, staying ahead requires a relentless commitment to innovation. At Adira Enterprises, we foster a culture of continuous learning and experimentation.
             </p>
             <p className={`text-lg text-gray-600 dark:text-gray-300 ${technologyInnovationVisible ? getAnimationClass('0.4s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.4s' }}>
               We are dedicated to exploring new technologies and methodologies to ensure that our clients benefit from the most advanced and effective solutions available.
@@ -261,7 +260,7 @@ const Hero = () => {
           <div className="max-w-5xl mx-auto">
             <h2 className={`text-3xl font-bold text-rhino-dark dark:text-gray-100 mb-4 ${commitmentClientsVisible ? getAnimationClass('0.2s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.2s' }}>Our Dedication to Your Success</h2>
             <p className={`text-lg text-gray-600 dark:text-gray-300 mb-4 ${commitmentClientsVisible ? getAnimationClass('0.3s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.3s' }}>
-              At Big Data Rhino, your success is our ultimate goal. We are dedicated to building long-lasting partnerships based on trust, transparency, and a shared commitment to achieving your objectives.
+              At Adira Enterprises, your success is our ultimate goal. We are dedicated to building long-lasting partnerships based on trust, transparency, and a shared commitment to achieving your objectives.
             </p>
             <p className={`text-lg text-gray-600 dark:text-gray-300 ${commitmentClientsVisible ? getAnimationClass('0.4s') : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '0.4s' }}>
               We strive to provide exceptional service and support, ensuring that you have the resources and expertise you need to thrive in the data-driven era.

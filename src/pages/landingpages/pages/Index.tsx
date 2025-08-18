@@ -19,7 +19,7 @@ import { submitContactForm } from '../../../lib/firebase';
 const ServicesPage = () => {
     // Set page title
     useEffect(() => {
-        document.title = 'Big Data Rhino | Data Analytics & AI Solutions | Veteran-Owned Data Science';
+        document.title = 'Adira Enterprises | Data Analytics & AI Solutions';
     }, []);
     const [activeService, setActiveService] = useState(null);
     const [isSubmitting, setIsSubmitting] = useState(false);
@@ -234,7 +234,7 @@ const ServicesPage = () => {
                         transition={{ duration: 1, ease: "easeOut", delay: 0.3 }}
                         className="text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tight"
                     >
-                        Empower Your Business with Our Services<span className="text-blue-500">✨</span>
+                        Empower Your Business with Our Services<span className="text-violet-500">✨</span>
                     </motion.h1>
                     <motion.p
                         initial={{ opacity: 0, y: 20 }}
@@ -273,7 +273,7 @@ const ServicesPage = () => {
                         transition={{ duration: 1, delay: 0.2, ease: 'easeOut' }}
                         className="text-lg md:text-xl leading-relaxed text-gray-700 max-w-4xl mx-auto px-4"
                     >
-                        Founded in February 2022 by Patrick Parks, a proud Reconnaissance Marine veteran, Big Data Rhino is driven by a mission to bring clarity and actionable insights to complex data challenges. We combine military precision with cutting-edge data science to empower smarter business decisions.
+                        Founded in February 2022 by Patrick Parks, a proud Reconnaissance Marine veteran, Adira Enterprises is driven by a mission to bring clarity and actionable insights to complex data challenges. We combine military precision with cutting-edge data science to empower smarter business decisions.
                     </motion.p>
 
                     <div className="mt-12 grid grid-cols-1 gap-6 max-w-4xl mx-auto">
@@ -287,7 +287,7 @@ const ServicesPage = () => {
                             <h3 className="text-2xl font-semibold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-purple-600 mb-4">Our Mission</h3>
                             <div className="text-gray-600 space-y-4">
                                 <p>
-                                    At Big Data Rhino, our mission is to harness the power of data and analytics to solve complex business challenges. We identify hidden patterns and opportunities within your data that others might miss.
+                                    At Adira Enterprises, our mission is to harness the power of data and analytics to solve complex business challenges. We identify hidden patterns and opportunities within your data that others might miss.
                                 </p>
                                 <p>
                                     We transform raw, unstructured data into strategic assets through our advanced analytics capabilities. Our solutions help organizations of all sizes make smarter decisions, reduce costs, and uncover new revenue streams.
@@ -657,7 +657,7 @@ const ServicesPage = () => {
                                             htmlFor={field}
                                             className={`absolute left-4 top-3 px-1 transition-all duration-200 pointer-events-none ${formData[field] ||
                                                     document.activeElement === document.getElementById(field)
-                                                    ? 'text-sm -translate-y-6 bg-white text-blue-500'
+                                                    ? 'text-sm -translate-y-6 bg-white text-violet-500'
                                                     : 'text-gray-500'
                                                 }`}
                                         >
@@ -690,7 +690,7 @@ const ServicesPage = () => {
                                     htmlFor="service"
                                     className={`absolute left-4 top-3 px-1 transition-all duration-200 pointer-events-none ${formData.service ||
                                             document.activeElement === document.getElementById('service')
-                                            ? 'text-sm -translate-y-6 bg-white text-blue-500'
+                                            ? 'text-sm -translate-y-6 bg-white text-violet-500'
                                             : 'text-gray-500'
                                         }`}
                                 >

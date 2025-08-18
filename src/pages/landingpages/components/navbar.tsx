@@ -29,7 +29,7 @@ const Navbar = () => {
         <img
           src={logoSrc}
           className="h-16 sm:h-20 lg:h-24 object-contain transition-all duration-200"
-          alt="Big Data Rhino Logo"
+          alt="Adira Enterprises Logo"
         />
         <div className="flex-1 flex justify-end">
           <Link
@@ -38,7 +38,7 @@ const Navbar = () => {
             title="Admin Portal"
           >
             <div className="flex items-center space-x-1 sm:space-x-2">
-              <FiShield className="w-3 h-3 sm:w-4 sm:h-4 group-hover:text-blue-300 transition-colors" />
+              <FiShield className="w-3 h-3 sm:w-4 sm:h-4 group-hover:text-violet-300 transition-colors" />
               <span className="text-xs sm:text-sm font-medium hidden sm:inline">Admin</span>
             </div>
           </Link>

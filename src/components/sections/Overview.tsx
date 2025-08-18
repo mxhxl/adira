@@ -72,7 +72,7 @@ const Overview = () => {
             ref={focusRef}
             className={`${baseCardClasses} ${focusAnimationClasses}`}
           >
-            <h3 className="text-2xl font-semibold text-blue-600 dark:text-blue-400 mb-6">
+            <h3 className="text-2xl font-semibold text-violet-600 dark:text-violet-400 mb-6">
               Our Focus
             </h3>
             <p className="text-gray-700 dark:text-gray-400 mb-4">
@@ -82,7 +82,7 @@ const Overview = () => {
               <ul className="list-none text-gray-600 dark:text-gray-300">
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -99,7 +99,7 @@ const Overview = () => {
                 </li>
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -116,7 +116,7 @@ const Overview = () => {
                 </li>
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -135,7 +135,7 @@ const Overview = () => {
               <ul className="list-none text-gray-600 dark:text-gray-300">
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -152,7 +152,7 @@ const Overview = () => {
                 </li>
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -169,7 +169,7 @@ const Overview = () => {
                 </li>
                 <li className="flex items-center mb-2">
                   <svg
-                    className="h-5 w-5 mr-2 text-blue-500"
+                    className="h-5 w-5 mr-2 text-violet-500"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -194,7 +194,7 @@ const Overview = () => {
             className={`${baseCardClasses} ${commitmentAnimationClasses}`}
             style={{ transitionDelay: '0.2s' }}
           >
-            <h3 className="text-2xl font-semibold text-blue-600 dark:text-blue-400 mb-6">
+            <h3 className="text-2xl font-semibold text-violet-600 dark:text-violet-400 mb-6">
               Our Commitment
             </h3>
             <p className="text-gray-700 dark:text-gray-400 mb-4">
@@ -203,7 +203,7 @@ const Overview = () => {
             <ul className="list-none text-gray-600 dark:text-gray-300">
               <li className="flex items-center mb-4">
                 <svg
-                  className="h-5 w-5 mr-2 text-blue-500"
+                  className="h-5 w-5 mr-2 text-violet-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -220,7 +220,7 @@ const Overview = () => {
               </li>
               <li className="flex items-center mb-4">
                 <svg
-                  className="h-5 w-5 mr-2 text-blue-500"
+                  className="h-5 w-5 mr-2 text-violet-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -237,7 +237,7 @@ const Overview = () => {
               </li>
               <li className="flex items-center mb-4">
                 <svg
-                  className="h-5 w-5 mr-2 text-blue-500"
+                  className="h-5 w-5 mr-2 text-violet-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -254,7 +254,7 @@ const Overview = () => {
               </li>
               <li className="flex items-center mb-4">
                 <svg
-                  className="h-5 w-5 mr-2 text-blue-500"
+                  className="h-5 w-5 mr-2 text-violet-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -271,7 +271,7 @@ const Overview = () => {
               </li>
               <li className="flex items-center mb-4">
                 <svg
-                  className="h-5 w-5 mr-2 text-blue-500"
+                  className="h-5 w-5 mr-2 text-violet-500"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"

@@ -44,7 +44,7 @@ const Footer = () => {
           {/* Company Information */}
           <div className="space-y-4">
             <h3 className="text-2xl font-bold">
-              <span style={{ color: '#0033A0' }}>Big Data</span> Rhino
+              <span style={{ color: '#7C3AED' }}>Adira</span> Enterprises
             </h3>
             <p className="text-gray-300 max-w-xs">
               Empowering businesses with cutting-edge data analytics, AI, and machine learning solutions.
@@ -78,7 +78,7 @@ const Footer = () => {
               <li><Link to="/" className="text-gray-300 hover:text-rhino-blue transition-colors">Home</Link></li>
               <li><Link to="/about" className="text-gray-300 hover:text-rhino-blue transition-colors">About</Link></li>
               <li><Link to="/services" className="text-gray-300 hover:text-rhino-blue transition-colors">Services</Link></li>
-              <li><Link to="/case-studies" className="text-gray-300 hover:text-rhino-blue transition-colors">Research</Link></li>
+              
               <li><Link to="/contact" className="text-gray-300 hover:text-rhino-blue transition-colors">Contact</Link></li>
             </ul>
           </div>
@@ -87,11 +87,7 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-semibold mb-4">Services</h4>
             <ul className="space-y-2">
-              <li><Link to="/solutions/ai-ml" className="text-gray-300 hover:text-rhino-blue transition-colors">AI & Machine Learning</Link></li>
-              <li><Link to="/services/data-migration" className="text-gray-300 hover:text-rhino-blue transition-colors">Data Migration</Link></li>
-              <li><Link to="/services/fintech" className="text-gray-300 hover:text-rhino-blue transition-colors">FinTech Solutions</Link></li>
-              <li><Link to="/services/custom-dev" className="text-gray-300 hover:text-rhino-blue transition-colors">Custom Development</Link></li>
-              <li><Link to="/services/government-solutions" className="text-gray-300 hover:text-rhino-blue transition-colors">Government Solutions</Link></li>
+              <li><Link to="/services" className="text-gray-300 hover:text-rhino-blue transition-colors">All Services</Link></li>
             </ul>
           </div>
 
@@ -160,7 +156,7 @@ const Footer = () => {
                     <button 
                       type="submit"
                       disabled={isSubmitting}
-                      className="bg-rhino-blue hover:bg-blue-600 text-white px-4 py-2 rounded-r-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="bg-rhino-blue hover:bg-violet-600 text-white px-4 py-2 rounded-r-md transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                     >
                       {isSubmitting ? 'Subscribing...' : 'Subscribe'}
                     </button>
@@ -173,7 +169,7 @@ const Footer = () => {
                 </form>
               </div>
               <div className="pt-4 border-t border-gray-700">
-                <p className="text-gray-400">© {new Date().getFullYear()} Big Data Rhino. All rights reserved.</p>
+                <p className="text-gray-400">© {new Date().getFullYear()} Adira Enterprises. All rights reserved.</p>
               </div>
             </div>
           </div>

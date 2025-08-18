@@ -2,7 +2,6 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Menu, X, ChevronDown, LogIn, LogOut, LayoutDashboard } from 'lucide-react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import ThemeToggle from '../common/ThemeToggle';
 import { Button } from '../ui/button';
 import { auth } from '@/lib/firebase';
 import { signOut, onAuthStateChanged } from 'firebase/auth';
@@ -142,57 +141,20 @@ const Header = () => {
       {
         title: 'Home',
         path: '/',
-        subItems: [
-          { name: 'Overview', path: '/overview' },
-          { name: 'Contact', path: '/contact' },
-        ],
+        subItems: [],
       },
       {
         title: 'About',
         path: '/about',
         subItems: [
           { name: 'Mission', path: '/about/mission' },
-          { name: 'Achievements', path: '/about/achievements' },
-          { name: 'Leadership', path: '/about/leadership' },
-          { name: 'News', path: '/about/news' },
+          { name: 'Vision', path: '/about/vision' },
         ],
       },
       {
         title: 'Services',
         path: '/services',
-        subItems: [
-          { name: 'Data Migration', path: '/services/data-migration' },
-          { name: 'Methane Mitigation', path: '/services/methane-mitigation' },
-          { name: 'Fintech Solutions', path: '/services/fintech' },
-          { name: 'Custom Development', path: '/services/custom-dev' },
-          { name: 'Government Solutions', path: '/services/government-solutions' },
-        ],
-      },
-      {
-        title: 'Solutions',
-        path: '/solutions',
-        subItems: [
-          { name: 'AI & ML', path: '/solutions/ai-ml' },
-          { name: 'Cybersecurity', path: '/solutions/cybersecurity' },
-          { name: 'Cloud', path: '/solutions/cloud' },
-        ],
-      },
-      {
-        title: 'Research',
-        path: '/research',
-        subItems: [
-          { name: 'Whitepapers', path: '/lead-generation/whitepaper-downloads' },
-          { name: 'Consultation', path: '/lead-generation/free-consultation' },
-        ],
-      },
-      {
-        title: 'Blogs',
-        path: '/blog',
-        subItems: [
-          { name: 'Articles', path: '/blog/articles' },
-          { name: 'Categories', path: '/blog/categories' },
-          { name: 'Newsletter', path: '/blog/newsletter' },
-        ],
+        subItems: [],
       },
       {
         title: 'Careers',
@@ -200,15 +162,19 @@ const Header = () => {
         subItems: [
           { name: 'Jobs', path: '/careers/jobs' },
           { name: 'Apply', path: '/careers/apply' },
-          { name: 'Culture', path: '/careers/culture' },
         ],
+      },
+      {
+        title: 'Contact Us',
+        path: '/contact-us',
+        subItems: [],
       },
     ],
     []
   );
 
   // Determine which logo to use based on the current theme
-  const logoSrc = theme === 'dark' ? '/BigDataRhinologo2.png' : '/BigDataRhinologo.png';
+  const logoSrc = '/BigDataRhinologo.png';
 
   return (
     <header
@@ -218,7 +184,7 @@ const Header = () => {
     >
       <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2">
-          <img src={logoSrc} className="h-24 w-18" alt="Big Data Rhino Logo" />
+          <img src={logoSrc} className="h-24 w-18" alt="Adira Enterprises Logo" />
         </Link>
 
         {/* Desktop Nav */}
@@ -232,7 +198,7 @@ const Header = () => {
             >
               <button
                 onClick={() => handleSubItemClick(item.path)}
-                className="text-sm text-black dark:text-white hover:text-blue-500 flex items-center gap-1"
+                className="text-sm text-black dark:text-white hover:text-violet-500 flex items-center gap-1"
               >
                 {item.title}
                 {item.subItems.length > 0 && <ChevronDown size={16} />}
@@ -265,7 +231,6 @@ const Header = () => {
 
         {/* Right Actions */}
         <div className="hidden md:flex items-center gap-4">
-          <ThemeToggle />
           {user ? (
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
@@ -298,7 +263,6 @@ const Header = () => {
 
         {/* Mobile Nav Toggle */}
         <div className="md:hidden flex items-center gap-3">
-          <ThemeToggle />
           <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
             {isMobileMenuOpen ? <X /> : <Menu />}
           </button>
@@ -352,7 +316,7 @@ const Header = () => {
                         <button
                           key={subItem.name}
                           onClick={() => handleSubItemClick(subItem.path)}
-                          className="block w-full text-left text-sm py-1 text-gray-600 dark:text-gray-300 hover:text-blue-500"
+                          className="block w-full text-left text-sm py-1 text-gray-600 dark:text-gray-300 hover:text-violet-500"
                         >
                           {subItem.name}
                         </button>

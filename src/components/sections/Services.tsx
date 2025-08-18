@@ -129,6 +129,57 @@ const Services = () => {
         </svg>
       ),
       features: ["Cloud Migration", "Serverless Architecture", "Containerization", "DevOps Automation", "Hybrid Cloud"]
+    },
+    {
+      title: "Cybersecurity",
+      description: "Protect your organization with end-to-end security solutions, including threat detection, incident response, and compliance.",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 11c.5304 0 1.0392-.2107 1.4142-.5858C13.7893 10.0392 14 9.5304 14 9V5a2 2 0 00-2-2 2 2 0 00-2 2v4c0 .5304.2107 1.0392.5858 1.4142C10.9608 10.7893 11.4696 11 12 11z" />
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10v6a7 7 0 0014 0v-6l-7-4-7 4z" />
+        </svg>
+      ),
+      features: ["Threat Detection", "Zero Trust", "Incident Response", "Compliance", "Security Audits"]
+    },
+    {
+      title: "Data Migration",
+      description: "Move data securely and efficiently across systems with minimal downtime and robust validation.",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 10l5-5 5 5M7 14l5 5 5-5" />
+        </svg>
+      ),
+      features: ["Legacy Modernization", "ETL Pipelines", "Cloud Migration", "Data Validation", "Cutover Planning"]
+    },
+    {
+      title: "Government Solutions",
+      description: "Tailored solutions for public sector digital transformation, analytics, and secure citizen services.",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M5 12h14l1 9H4l1-9zM12 3l9 7H3l9-7z" />
+        </svg>
+      ),
+      features: ["Open Data Portals", "Citizen Services", "Secure Interop", "Compliance", "GovCloud"]
+    },
+    {
+      title: "Custom Development",
+      description: "Build bespoke applications and platforms aligned to your unique business needs and workflows.",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 7h18M3 12h18M3 17h18" />
+        </svg>
+      ),
+      features: ["Full-Stack Apps", "APIs", "Systems Integration", "UI/UX", "QA Automation"]
+    },
+    {
+      title: "Data Engineering",
+      description: "Design and operate reliable data platforms, pipelines, and warehouses at scale.",
+      icon: (
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      ),
+      features: ["Lakehouse", "Streaming", "Orchestration", "Data Quality", "Observability"]
     }
   ];
 
@@ -148,7 +199,7 @@ const Services = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
             <div
               key={index}

@@ -9,17 +9,14 @@ import { ThemeProvider } from "./context/ThemeContext";
 import Index from "./pages/Index";
 import About from "./pages/About";
 import Services from "./pages/Services";
-import Research from "./pages/Research";
+ 
 import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import ForgotPassword from "./pages/ForgotPassword";
 import Signup from "./pages/Signup";
 import NotFound from "./pages/NotFound";
 
-import Solutions from "./pages/Solutions";
-import Blog from "./pages/Blog";
-import BlogArticle from "./pages/BlogArticle";
-import BlogDetail from './pages/BlogDetail';
+ 
 
 import Careers from "./pages/Careers";
 import Overview from "./pages/Overview";
@@ -28,41 +25,20 @@ import ContactUs from "./pages/ContactUs";
 
 // About subsections
 import Mission from "./pages/about/Mission";
-import Achievements from "./pages/about/Achievements";
-import Leadership from "./pages/about/Leadership";
-import News from "./pages/about/News";
+import Vision from "./pages/about/Vision";
 
 // Services subsections
-import DataMitigation from "./pages/services/DataMitigation.tsx";
-import MethaneMitigation from "./pages/services/MethaneMitigation";
-import Fintech from "./pages/services/Fintech";
-import CustomDev from "./pages/services/CustomDev";
-import GovernmentSolutions from "./pages/services/GovernmentSolutions";
+ 
 
-// Solutions subsections
-import AiMl from "./pages/solutions/AiMl";
-import Cybersecurity from "./pages/solutions/Cybersecurity";
-import Cloud from "./pages/solutions/Cloud";
+ 
 
-// Case Studies subsections
-import Problem from "./pages/case-studies/Problem";
-import Solution from "./pages/case-studies/Solution";
-import Results from "./pages/case-studies/Results";
-import Insights from "./pages/case-studies/Insights";
+ 
 
-// Blog subsections
-import Articles from "./pages/blog/Articles";
-import Categories from "./pages/blog/Categories";
-import CategoryBlogs from "./pages/blog/CategoryBlogs";
-import Newsletter from "./pages/blog/Newsletter";
-import SeoContent from "./pages/blog/SeoContent";
-import Tags from "./pages/blog/Tags";
-import ArticleDetail from "./pages/ArticleDetail";
+ 
 
 // Careers subsections
 import Jobs from "./pages/careers/Jobs";
 import Apply from "./pages/careers/Apply";
-import Culture from "./pages/careers/Culture";
 
 // Lead Generation subsections
 import WhitepaperDownloads from "./pages/lead-generation/WhitepaperDownloads";
@@ -148,25 +124,12 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<About />} />
             <Route path="/services" element={<Services />} />
-            <Route path="/research" element={<Research />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<Login />} />
             <Route path="/forgot-password" element={<ForgotPassword />} />
             <Route path="/signup" element={<Signup />} />
-            <Route path="/solutions" element={<Solutions />} />
 
-            {/* Blog routes */}
-            <Route path="/blog" element={<Blog />} />
-            <Route path="/blog/:slug" element={<BlogDetail />} />
             
-            {/* Blog subsections */}
-            <Route path="/blog/articles" element={<Articles />} />
-            <Route path="/blog/articles/:slug" element={<ArticleDetail />} />
-            <Route path="/blog/categories" element={<Categories />} />
-            <Route path="/blog/category/:categorySlug" element={<CategoryBlogs />} />
-            <Route path="/blog/newsletter" element={<Newsletter />} />
-            <Route path="/blog/seo-content" element={<SeoContent />} />
-            <Route path="/blog/tags" element={<Tags />} />
 
             {/* Careers */}
             <Route path="/careers" element={<Careers />} />
@@ -183,33 +146,18 @@ const App = () => (
 
             {/* About subsections */}
             <Route path="/about/mission" element={<Mission />} />
-            <Route path="/about/achievements" element={<Achievements />} />
-            <Route path="/about/leadership" element={<Leadership />} />
-            <Route path="/about/news" element={<News />} />
+            <Route path="/about/vision" element={<Vision />} />
 
-            {/* Services subsections */}
-            <Route path="/services/data-migration" element={<DataMitigation />} />
-            <Route path="/services/methane-mitigation" element={<MethaneMitigation />} />
-            <Route path="/services/fintech" element={<Fintech />} />
-            <Route path="/services/custom-dev" element={<CustomDev />} />
-            <Route path="/services/government-solutions" element={<GovernmentSolutions />} />
+            
 
-            {/* Solutions subsections */}
-            <Route path="/solutions/ai-ml" element={<AiMl />} />
-            <Route path="/solutions/cybersecurity" element={<Cybersecurity />} />
-            <Route path="/solutions/cloud" element={<Cloud />} />
+            
 
-            {/* Case Studies subsections */}
-            <Route path="/case-studies" element={<Research />} />
-            <Route path="/case-studies/problem" element={<Research />} />
-            <Route path="/case-studies/solution" element={<Research />} />
-            <Route path="/case-studies/results" element={<Research />} />
-            <Route path="/case-studies/insights" element={<Research />} />
+            
 
             {/* Careers subsections */}
             <Route path="/careers/jobs" element={<Jobs />} />
             <Route path="/careers/apply" element={<Apply />} />
-            <Route path="/careers/culture" element={<Culture />} />
+            
 
             {/* Lead Generation subsections */}
             <Route path="/lead-generation/whitepaper-downloads" element={<WhitepaperDownloads />} />

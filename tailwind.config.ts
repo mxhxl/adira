@@ -1,5 +1,6 @@
 
 import type { Config } from "tailwindcss";
+import colors from 'tailwindcss/colors';
 
 export default {
 	darkMode: ["class"],
@@ -29,6 +30,7 @@ export default {
 				mono: ['SF Mono', 'monospace'],
 			},
 			colors: {
+				blue: colors.violet,
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
 				ring: 'hsl(var(--ring))',
@@ -73,8 +75,8 @@ export default {
 					ring: 'hsl(var(--sidebar-ring))'
 				},
                 rhino: {
-                    blue: '#0A84FF',
-                    darkBlue: '#065BBF',
+                    blue: '#7C3AED',
+                    darkBlue: '#5B21B6',
                     gray: '#8E9196',
                     lightGray: '#F5F7FA',
                     dark: '#1A1F2C',

@@ -75,12 +75,8 @@ const InteractiveBackground = () => {
       draw() {
         if (!ctx) return;
         
-        // Set color based on theme
-        if (this.isDark) {
-          ctx.fillStyle = 'rgba(255, 255, 255, 0.6)';
-        } else {
-          ctx.fillStyle = 'rgba(10, 132, 255, 0.6)';
-        }
+        // Always purple in light theme
+        ctx.fillStyle = 'rgba(128, 0, 128, 0.6)';
         
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
@@ -174,12 +170,8 @@ const InteractiveBackground = () => {
           const distance = Math.sqrt(dx * dx + dy * dy);
           
           if (distance < 120) { // Increased connection distance
-            // Set line color based on theme
-            if (theme === 'dark') {
-              ctx.strokeStyle = `rgba(255, 255, 255, ${0.3 - distance/400})`; // Enhanced visibility
-            } else {
-              ctx.strokeStyle = `rgba(10, 132, 255, ${0.3 - distance/400})`;
-            }
+            // Purple lines
+            ctx.strokeStyle = `rgba(128, 0, 128, ${0.3 - distance/400})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
@@ -191,7 +183,7 @@ const InteractiveBackground = () => {
     };
     
     // Initialize and start animation
-    init(theme === 'dark');
+    init(false);
     animate();
     
     // Update particles when theme changes - this effect will re-run when theme changes

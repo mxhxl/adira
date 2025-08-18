@@ -1,13 +1,13 @@
 // src/context/ThemeContext.tsx
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
-type Theme = 'light' | 'dark';
+type Theme = 'light';
 
 interface ThemeContextType {
   // Main website theme
   theme: Theme;
   setTheme: (theme: Theme) => void;
-  toggleTheme: () => void; // Add this for ThemeToggle.tsx
+  toggleTheme: () => void; // kept for compatibility, no-op
   
   // Admin-specific theme
   adminTheme: Theme;
@@ -19,25 +19,13 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   // Initialize main website theme from localStorage or default to 'light'
-  const [theme, setTheme] = useState<Theme>(() => {
-    const savedTheme = localStorage.getItem('theme') as Theme;
-    // Check for saved theme or system preference
-    return savedTheme || 
-      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  });
+  const [theme, setTheme] = useState<Theme>('light');
 
   // Initialize admin theme from localStorage or default to 'light'
-  const [adminTheme, setAdminTheme] = useState<Theme>(() => {
-    const savedAdminTheme = localStorage.getItem('adminTheme') as Theme;
-    // Check for saved theme or system preference
-    return savedAdminTheme || 
-      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-  });
+  const [adminTheme, setAdminTheme] = useState<Theme>('light');
 
   // Toggle functions
-  const toggleTheme = () => {
-    setTheme(prevTheme => prevTheme === 'light' ? 'dark' : 'light');
-  };
+  const toggleTheme = () => {};
 
   const toggleAdminTheme = () => {
     setAdminTheme(prevTheme => prevTheme === 'light' ? 'dark' : 'light');
@@ -45,36 +33,25 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   // Update localStorage and apply main theme when it changes
   useEffect(() => {
-    localStorage.setItem('theme', theme);
-    
-    // Apply theme to document (only if not in admin section)
-    if (!window.location.pathname.startsWith('/admin')) {
-      document.documentElement.classList.remove('light', 'dark');
-      document.documentElement.classList.add(theme);
-    }
-    
-    console.log('Main website theme set to:', theme);
+    localStorage.setItem('theme', 'light');
+    document.documentElement.classList.remove('dark');
+    document.documentElement.classList.add('light');
   }, [theme]);
 
   // Update localStorage for admin theme when it changes
   useEffect(() => {
-    localStorage.setItem('adminTheme', adminTheme);
-    
-    // Apply admin theme to document (only when in admin section)
+    localStorage.setItem('adminTheme', 'light');
     if (window.location.pathname.startsWith('/admin')) {
-      document.documentElement.classList.remove('light', 'dark');
-      document.documentElement.classList.add(adminTheme);
+      document.documentElement.classList.remove('dark');
+      document.documentElement.classList.add('light');
     }
-    
-    console.log('Admin theme set to:', adminTheme);
   }, [adminTheme]);
 
   // Listen for route changes to apply the correct theme
   useEffect(() => {
     const handleRouteChange = () => {
-      const isAdminRoute = window.location.pathname.startsWith('/admin');
-      document.documentElement.classList.remove('light', 'dark');
-      document.documentElement.classList.add(isAdminRoute ? adminTheme : theme);
+      document.documentElement.classList.remove('dark');
+      document.documentElement.classList.add('light');
     };
 
     // Set initial theme
